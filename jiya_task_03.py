@@ -4,7 +4,7 @@
 # ============================================================
 #
 #  Name            : Jiya Maheshwari
-#  GitHub username : 
+#  GitHub username : jiyamaheswari2007-bot
 #  Date            : 12/06/2026
 #
 #  ⚠ BEFORE YOU START
